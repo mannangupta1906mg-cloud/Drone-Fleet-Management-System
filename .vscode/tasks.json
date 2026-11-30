@@ -1,0 +1,36 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Build Drone Fleet",
+            "type": "cppbuild",
+            "command": "g++",
+            "args": [
+                "-std=c++11",
+                "-Wall",
+                "-Wextra",
+                "-pedantic",
+                "-g",
+                "${workspaceFolder}\\main.cpp",
+                "${workspaceFolder}\\Drone.cpp",
+                "${workspaceFolder}\\Mission.cpp",
+                "${workspaceFolder}\\Graph.cpp",
+                "${workspaceFolder}\\Fleet.cpp",
+                "${workspaceFolder}\\MissionManager.cpp",
+                "${workspaceFolder}\\Routing.cpp",
+                "-o",
+                "${workspaceFolder}\\drone_fleet.exe"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}

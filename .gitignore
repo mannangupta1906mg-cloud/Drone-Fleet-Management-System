@@ -1,0 +1,30 @@
+# Compiled binaries and libraries
+*.exe
+*.dll
+*.so
+*.dylib
+*.a
+
+# Object files and precompiled headers
+*.o
+*.obj
+*.gch
+*.pch
+
+# Debugger and compiler artifacts
+*.pdb
+*.ilk
+*.idb
+*.dSYM/
+core
+core.*
+
+# Generated build output
+/build/
+/bin/
+/obj/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+desktop.ini
